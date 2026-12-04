@@ -26,7 +26,8 @@ public enum Keys
     PlanDatabase,
     PlanManifest,
     ConfigDirectory,
-    ReplayDirectory
+    ReplayDirectory,
+    BitmapDirectory
 }
 
 public class Plugin(IDalamudPluginInterface dalamud) : HostedPlugin(dalamud), IAsyncDalamudPlugin
@@ -55,6 +56,8 @@ public class Plugin(IDalamudPluginInterface dalamud) : HostedPlugin(dalamud), IA
             .Keyed<FileInfo>(Keys.PlanManifest);
         containerBuilder.Register(ctx => new DirectoryInfo(Path.Join(ctx.ResolveKeyed<DirectoryInfo>(Keys.ConfigDirectory).FullName, "replays")))
             .Keyed<DirectoryInfo>(Keys.ReplayDirectory);
+        containerBuilder.Register(ctx => new DirectoryInfo(Path.Join(ctx.ResolveKeyed<DirectoryInfo>(Keys.ConfigDirectory).FullName, "obstacles")))
+            .Keyed<DirectoryInfo>(Keys.BitmapDirectory);
 
         // lower level stuff
         containerBuilder.Register(ctx => new ReplayVisualization.GaugeVisualizer(ctx.Resolve<IUiBuilder>().FontAtlas)).SingleInstance();
@@ -83,6 +86,7 @@ public class Plugin(IDalamudPluginInterface dalamud) : HostedPlugin(dalamud), IA
         containerBuilder.RegisterType<ZoneModuleManager>().InstancePerLifetimeScope();
         containerBuilder.RegisterType<AIHintsBuilder>().InstancePerLifetimeScope();
         containerBuilder.RegisterType<AIHints>().InstancePerLifetimeScope();
+        containerBuilder.RegisterType<ConfigUI>().InstancePerLifetimeScope().WithAttributeFiltering();
 
         // framework update stuff
         containerBuilder.RegisterSingletonSelfAndInterfaces<DtrService>();
@@ -109,6 +113,7 @@ public class Plugin(IDalamudPluginInterface dalamud) : HostedPlugin(dalamud), IA
 
             Service.Camera = scope.Resolve<ICamera>();
             Service.Shadowcast = scope.Resolve<IShadowcast>();
+            Service.BitmapDirectory = scope.ResolveKeyed<DirectoryInfo>(Keys.BitmapDirectory);
 
             Service.WindowSystem = scope.Resolve<IWindowSystemFactory>().Create("vbm");
         });
