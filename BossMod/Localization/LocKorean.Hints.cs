@@ -1306,5 +1306,16 @@ static partial class LocKorean
         ("Use shield!", "방패 사용!"),
         ("Face boss!", "보스 바라보기!"),
         ("Grab shield!", "방패 줍기!"),
+
+        // BossMod.Modules: T09DragonsNeck, T16RamuhH, A33ThunderGod, O10NMidgardsormr; Components/StayMove.cs (v7.5.8.6+)
+        ("Jump back onto the platform!", "발판 위로 다시 뛰어오르세요!"),
+        ("Imp Punch Typhon!", "물요정 주먹으로 티폰 때리기!"),
+        ("Get hit by Aqua Breath!", "물의 숨결에 맞으세요!"),
+        ("Invigoration stacks: {0}", "기분 최고 중첩: {0}"),
+        ("Drop thunderstorm on {0}!", "{0}에게 번개 폭풍 떨어뜨리기!"),
+        ("Don't use actions!", "기술 사용 금지!"),
+        ("Cleanse tank(s)!", "탱커 에스나!"),
+        ("Thin ice: any step slides you {0}y, stand still!", "얼음 바닥: 한 걸음만 움직여도 {0}m 미끄러짐, 가만히 서기!"),
+        ("Stop attacking!", "공격 멈추기!"),
     ];
 }

@@ -453,5 +453,11 @@ static partial class LocKorean
         // BossMod/Services/SlashCommandService.cs (v7.5.8.2+)
         ("set specified player or slot as target for the FollowSlot module", "지정한 플레이어 또는 슬롯을 FollowSlot 모듈의 대상으로 설정"),
         ("reset FollowSlot module behavior to default", "FollowSlot 모듈 동작을 기본값으로 되돌리기"),
+
+        // BossMod/ActionQueue/ClassShared.cs, BossMod/Services/SlashCommandService.cs (v7.5.8.9+)
+        ("Miscellaneous settings", "기타 설정"),
+        ("Automatically complete QTEs", "QTE 자동 완료"),
+        ("<name>/<index>", "<이름>/<번호>"),
+        ("set the active cdplan to one with the given name or index", "지정한 이름 또는 번호의 쿨다운 계획을 활성화"),
     ];
 }

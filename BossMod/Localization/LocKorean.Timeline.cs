@@ -1800,5 +1800,9 @@ static partial class LocKorean
         ("Cocoon markers", "빛의 고치 징"),
         ("Shatter", "파쇄"),
         ("Minibots appear", "소형 로봇 등장"),
+
+        // BossMod.Modules: RM04NWickedThunder, T07Doomtrain (v7.5.8.6+)
+        ("Until final stampede", "마지막 대포 집중 연사까지"),
+        ("Orb dies", "구슬 처치"),
     ];
 }
