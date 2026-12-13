@@ -459,5 +459,14 @@ static partial class LocKorean
         ("Automatically complete QTEs", "QTE 자동 완료"),
         ("<name>/<index>", "<이름>/<번호>"),
         ("set the active cdplan to one with the given name or index", "지정한 이름 또는 번호의 쿨다운 계획을 활성화"),
+
+        // BossMod/ActionTweaks (turbo hotbars, custom combos), BossMod/Replay/ReplayManagementConfig.cs (v7.5.8.15+)
+        ("Turbo hotbars", "핫바 연타 유지"),
+        ("Holding a hotbar keybind keeps using the slot", "핫바 단축키를 누르고 있으면 그 칸을 계속 사용"),
+        ("Repeat interval (ms)", "반복 간격 (ms)"),
+        ("Custom combos", "사용자 콤보"),
+        ("Enable custom combos", "사용자 콤보 사용"),
+        ("CustomCombo", "사용자 콤보"),
+        ("Automatically upload anonymous replays", "익명 리플레이 자동 업로드"),
     ];
 }

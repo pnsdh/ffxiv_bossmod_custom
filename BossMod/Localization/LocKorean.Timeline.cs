@@ -1804,5 +1804,19 @@ static partial class LocKorean
         // BossMod.Modules: RM04NWickedThunder, T07Doomtrain (v7.5.8.6+)
         ("Until final stampede", "마지막 대포 집중 연사까지"),
         ("Orb dies", "구슬 처치"),
+
+        // BossMod.Modules/RealmReborn: D233Kraken, D242SpareBody, T05Nabriales, T18UrthsFount (v7.5.8.15+)
+        ("Tentacles", "촉수"),
+        ("Arms, waterspouts, tentacles", "팔, 소용돌이, 촉수"),
+        ("Spare Body or Paiyo death", "예비용 육체 또는 파이요 레이요 처치"),
+        ("Fight", "전투"),
+        ("P1: until 95%", "P1: 95%까지"),
+        ("P1: until 80%", "P1: 80%까지"),
+        ("P1: until 60%", "P1: 60%까지"),
+        ("P2: until 15% hp or 6:00", "P2: HP 15% 또는 6:00까지"),
+        ("Raidwide + bleed", "전체 공격 + 고통"),
+        ("Slow circles", "둔화 장판"),
+        ("Gagnrath soon", "곧 가근라드"),
+        ("Gungnir targets", "투창 궁니르 대상"),
     ];
 }
